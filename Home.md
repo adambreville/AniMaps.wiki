@@ -6,7 +6,7 @@ Nous avons utilisé plusieurs API web :
 
 - La liste des espèces en danger fournie en cliquant sur un pays est obtenue grâce à l'API RedList. Cette requête est dans la partie "plotOptions" du script maps/highmaps_continents.js
 
-- Les informations affichées en cliquant sur une espèce sont obtenues grâce à l'API RedList. 
+- Les informations affichées en cliquant sur une espèce sont obtenues grâce à l'API RedList (redlist/getinfospecies.js). 
 
 - L'image de l'espèce affichée au clic sur le nom de l'espèce est obtenue grâce à l'API DBpedia (image_dbpedia/get_image.js).
 
