@@ -4,7 +4,7 @@ Nous avons utilisé plusieurs API web :
 
 - Les données affichées sur la carte ont été récupérées grâce à l'API RedList (redlist/heatmap_data.js). Nous n'avons pas réussi à faire le lien dynamique entre ces deux APIs pour afficher directement les données sur la carte au chargement de la page, donc nous avons mis ces données en dur au début du script highmaps_continents.js
 
-- La liste des espèces en danger fournie en cliquant sur un pays est obtenue grâce à l'API RedList (redlist/get_listspecies.js).
+- La liste des espèces en danger fournie en cliquant sur un pays est obtenue grâce à l'API RedList (redlist/get_listspecies.js). Jquery est utilisé pour mettre à jour cette liste.
 
 - Les informations affichées en cliquant sur une espèce sont obtenues grâce à l'API RedList (redlist/get_infospecies.js). 
 
